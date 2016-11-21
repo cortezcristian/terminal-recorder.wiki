@@ -11,5 +11,5 @@ Note From: [redux-slider-monitor](https://github.com/calesce/redux-slider-monito
 Ideas: 
 
 - Implement [react-slider](https://github.com/mpowaga/react-slider) / [Demo](https://mpowaga.github.io/react-slider/)
-- Batch Actions [using reducer response](https://github.com/reactjs/redux/issues/911#issuecomment-149192251)
+- Batch Actions [using reducer response](https://github.com/reactjs/redux/issues/911#issuecomment-149192251) / [dan_abramov tweet](https://twitter.com/dan_abramov/status/656074974533459968)
 - Undo / Redo Actions with Redux: higher order reducer to add undo/redo functionality to redux state containers [redux-undo](https://github.com/omnidan/redux-undo)
